@@ -1,0 +1,1 @@
+The game consists 20 levels starts with only one button to push. With the player progress though each level, one more LED light will flash. If the player makes a mistake, the buzzer make a low frequency buzz sound and the program reset the game to level 1. If the player finishes a total of 20 levels, the game reset to level 1.
